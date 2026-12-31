@@ -469,55 +469,55 @@ The following figures provide visual support for the statistical results and all
 
 ### Figure 1. Annual precipitation total (PRCPTOT)
 
-![Annual precipitation total](grafiks/Fig01_PRCPTOT_annual.png)
+![Annual precipitation total](Fig01_PRCPTOT_annual.png)
 
 The figure illustrates the interannual variability of annual precipitation totals during 1981–2025. The regional mean is 432.44 mm, with a positive regional linear tendency of +17.73 mm decade⁻¹.
 
 ### Figure 2. Wet-day frequency (R1mm)
 
-![Wet-day frequency](grafiks/Fig02_R1mm_wet_days.png)
+![Wet-day frequency](Fig02_R1mm_wet_days.png)
 
 R1mm represents the annual number of days with precipitation of at least 1 mm. The regional mean is 70.57 days yr⁻¹.
 
 ### Figure 3. Heavy precipitation days (R10mm)
 
-![Heavy precipitation days](grafiks/Fig03_R10mm_heavy_days.png)
+![Heavy precipitation days](Fig03_R10mm_heavy_days.png)
 
 R10mm describes the annual frequency of precipitation days exceeding the 10 mm threshold. Its regional mean is 11.64 days yr⁻¹.
 
 ### Figure 4. Very heavy precipitation days (R20mm)
 
-![Very heavy precipitation days](grafiks/Fig04_R20mm_very_heavy_days.png)
+![Very heavy precipitation days](Fig04_R20mm_very_heavy_days.png)
 
 R20mm represents the frequency of days with precipitation of at least 20 mm. The regional mean is 2.27 days yr⁻¹.
 
 ### Figure 5. Simple daily intensity index (SDII)
 
-![Daily precipitation intensity](grafiks/Fig05_SDII_intensity.png)
+![Daily precipitation intensity](Fig05_SDII_intensity.png)
 
 SDII describes the mean precipitation amount per wet day. The regional mean is 6.09 mm day⁻¹.
 
 ### Figure 6. Maximum one-day precipitation (RX1day)
 
-![Maximum one-day precipitation](grafiks/Fig06_RX1day_extreme.png)
+![Maximum one-day precipitation](Fig06_RX1day_extreme.png)
 
 RX1day represents the maximum daily precipitation amount recorded during each year. Its regional mean is 29.92 mm.
 
 ### Figure 7. Maximum consecutive five-day precipitation (RX5day)
 
-![Maximum five-day precipitation](grafiks/Fig07_RX5day_extreme.png)
+![Maximum five-day precipitation](Fig07_RX5day_extreme.png)
 
 RX5day describes the maximum precipitation accumulated over five consecutive days. The regional mean is 55.17 mm.
 
 ### Figure 8. Maximum consecutive dry days (CDD)
 
-![Maximum consecutive dry days](grafiks/Fig08_CDD_dry_spells.png)
+![Maximum consecutive dry days](Fig08_CDD_dry_spells.png)
 
 CDD represents the longest annual sequence of dry days. The regional mean is 89.93 days.
 
 ### Figure 9. Maximum consecutive wet days (CWD)
 
-![Maximum consecutive wet days](grafiks/Fig09_CWD_wet_spells.png)
+![Maximum consecutive wet days](Fig09_CWD_wet_spells.png)
 
 CWD describes the longest annual sequence of wet days. The regional mean is 7.00 days.
 
@@ -525,43 +525,43 @@ CWD describes the longest annual sequence of wet days. The regional mean is 7.00
 
 ### Figure 10. Provincial precipitation-index heatmap
 
-![Provincial precipitation heatmap](grafiks/Fig10_Provincial_Heatmap_EN.png)
+![Provincial precipitation heatmap](Fig10_Provincial_Heatmap_EN.png)
 
 This figure compares the precipitation characteristics of the nine provinces and illustrates the spatial heterogeneity of the evaluated indices.
 
 ### Figure 11. Regional precipitation profile
 
-![Regional precipitation profile](grafiks/Fig10_Regional_Profile_Heatmap_EN.png)
+![Regional precipitation profile](Fig10_Regional_Profile_Heatmap_EN.png)
 
 The regional profile summarizes the relative behavior of the precipitation indices and provides a comparative overview of the study area.
 
 ### Figure 12. Provincial Sen's slope comparison
 
-![Sen slope comparison](grafiks/Fig10_Sens_Slope_Comparison_EN.png)
+![Sen slope comparison](Fig10_Sens_Slope_Comparison_EN.png)
 
 The figure compares trend magnitudes among provinces and highlights differences in the direction and strength of precipitation changes.
 
 ### Figure 13. Provincial boxplots
 
-![Provincial boxplots](grafiks/Comp_Boxplot_Provinces_EN.png)
+![Provincial boxplots](Comp_Boxplot_Provinces_EN.png)
 
 The boxplots illustrate the distribution, central tendency, and dispersion of precipitation characteristics across the nine provinces.
 
 ### Figure 14. Coefficient of variation
 
-![Coefficient of variation](grafiks/Comp_CV_Heatmap_Bars_EN.png)
+![Coefficient of variation](Comp_CV_Heatmap_Bars_EN.png)
 
 The figure compares relative interannual variability among precipitation indices and provinces.
 
 ### Figure 15. Seasonal precipitation boxplots
 
-![Seasonal boxplots](grafiks/Comp_Seasonal_Boxplot_EN.png)
+![Seasonal boxplots](Comp_Seasonal_Boxplot_EN.png)
 
 The seasonal boxplots demonstrate the differences in precipitation distributions among winter, spring, summer, and autumn.
 
 ### Figure 16. Seasonal precipitation shares
 
-![Seasonal precipitation shares](grafiks/Comp_Seasonal_Share_Heatmap_EN.png)
+![Seasonal precipitation shares](Comp_Seasonal_Share_Heatmap_EN.png)
 
 This figure illustrates the seasonal contribution of precipitation in each province and highlights the dominance of winter and spring precipitation.
 
@@ -569,43 +569,43 @@ This figure illustrates the seasonal contribution of precipitation in each provi
 
 ### Figure 17. PRCPTOT anomalies
 
-![PRCPTOT anomalies](grafiks/Comp_Anomaly_PRCPTOT_EN.png)
+![PRCPTOT anomalies](Comp_Anomaly_PRCPTOT_EN.png)
 
 The anomaly analysis illustrates departures from the long-term precipitation mean and identifies relatively wet and dry periods.
 
 ### Figure 18. R1mm anomalies
 
-![R1mm anomalies](grafiks/Comp_Anomaly_R1mm_EN.png)
+![R1mm anomalies](Comp_Anomaly_R1mm_EN.png)
 
 This figure illustrates temporal anomalies in wet-day frequency.
 
 ### Figure 19. R10mm anomalies
 
-![R10mm anomalies](grafiks/Comp_Anomaly_R10mm_EN.png)
+![R10mm anomalies](Comp_Anomaly_R10mm_EN.png)
 
 The figure evaluates interannual deviations in heavy precipitation-day frequency.
 
 ### Figure 20. SDII anomalies
 
-![SDII anomalies](grafiks/Comp_Anomaly_SDII_EN.png)
+![SDII anomalies](Comp_Anomaly_SDII_EN.png)
 
 The figure illustrates temporal deviations in mean wet-day precipitation intensity.
 
 ### Figure 21. RX1day anomalies
 
-![RX1day anomalies](grafiks/Comp_Anomaly_RX1day_EN.png)
+![RX1day anomalies](Comp_Anomaly_RX1day_EN.png)
 
 The figure evaluates anomalies in annual maximum one-day precipitation.
 
 ### Figure 22. CDD anomalies
 
-![CDD anomalies](grafiks/Comp_Anomaly_CDD_EN.png)
+![CDD anomalies](Comp_Anomaly_CDD_EN.png)
 
 This figure illustrates annual deviations in maximum consecutive dry-day duration.
 
 ### Figure 23. CWD anomalies
 
-![CWD anomalies](grafiks/Comp_Anomaly_CWD_EN.png)
+![CWD anomalies](Comp_Anomaly_CWD_EN.png)
 
 The figure evaluates anomalies in maximum consecutive wet-day duration.
 
@@ -613,37 +613,37 @@ The figure evaluates anomalies in maximum consecutive wet-day duration.
 
 ### Figure 24. Mann–Kendall trend counts
 
-![Mann-Kendall trend counts](grafiks/Fig_MK_Trend_Counts_EN.png)
+![Mann-Kendall trend counts](Fig_MK_Trend_Counts_EN.png)
 
 The figure summarizes the number and direction of statistically significant Mann–Kendall trends across the province-index combinations.
 
 ### Figure 25. Mann–Kendall Z-score heatmap
 
-![Mann-Kendall Z-score heatmap](grafiks/Fig_MK_ZScore_Heatmap_EN.png)
+![Mann-Kendall Z-score heatmap](Fig_MK_ZScore_Heatmap_EN.png)
 
 The heatmap provides a comparative representation of the direction and magnitude of the standardized Mann–Kendall test statistics.
 
 ### Figure 26. Pettitt change-point years
 
-![Pettitt change-point years](grafiks/Fig_Pettitt_Changepoint_Years_EN.png)
+![Pettitt change-point years](Fig_Pettitt_Changepoint_Years_EN.png)
 
 The figure illustrates the temporal distribution of statistically significant change points identified by Pettitt's test.
 
 ### Figure 27. Pettitt relative shifts
 
-![Pettitt relative shifts](grafiks/Fig_Pettitt_Relative_Shift_Heatmap_EN.png)
+![Pettitt relative shifts](Fig_Pettitt_Relative_Shift_Heatmap_EN.png)
 
 The heatmap compares the magnitude and direction of the detected pre-change and post-change differences.
 
 ### Figure 28. Sen's slope bars
 
-![Sen slope bars](grafiks/Fig_Sens_Slope_Bars_EN.png)
+![Sen slope bars](Fig_Sens_Slope_Bars_EN.png)
 
 The figure presents the estimated trend magnitudes for selected precipitation indices.
 
 ### Figure 29. Sen's slope forest plot
 
-![Sen slope forest plot](grafiks/Fig_Sens_Slope_Forest_CI_EN.png)
+![Sen slope forest plot](Fig_Sens_Slope_Forest_CI_EN.png)
 
 The forest plot illustrates Sen's slope estimates and their confidence intervals, allowing the direction, magnitude, and uncertainty of the estimated trends to be evaluated.
 
@@ -651,55 +651,55 @@ The forest plot illustrates Sen's slope estimates and their confidence intervals
 
 ### Figure 30. Adıyaman
 
-![Adıyaman precipitation characteristics](grafiks/Fig_TS_Adiyaman_EN.png)
+![Adıyaman precipitation characteristics](Fig_TS_Adiyaman_EN.png)
 
 Adıyaman exhibits significant increases in several precipitation indices. The Pettitt results also indicate changes in R20mm, SDII, and RX5day.
 
 ### Figure 31. Batman
 
-![Batman precipitation characteristics](grafiks/Fig_TS_Batman_EN.png)
+![Batman precipitation characteristics](Fig_TS_Batman_EN.png)
 
 Batman has the highest mean annual precipitation total among the nine provinces. The modified Mann–Kendall analysis also identifies an additional significant RX5day trend.
 
 ### Figure 32. Diyarbakır
 
-![Diyarbakır precipitation characteristics](grafiks/Fig_TS_Diyarbakir_EN.png)
+![Diyarbakır precipitation characteristics](Fig_TS_Diyarbakir_EN.png)
 
 Diyarbakır exhibits a significant increasing CWD trend and a corresponding Pettitt change point in 1997.
 
 ### Figure 33. Gaziantep
 
-![Gaziantep precipitation characteristics](grafiks/Fig_TS_Gaziantep_EN.png)
+![Gaziantep precipitation characteristics](Fig_TS_Gaziantep_EN.png)
 
 Gaziantep has a relatively high PRCPTOT coefficient of variation, indicating substantial interannual precipitation variability.
 
 ### Figure 34. Kilis
 
-![Kilis precipitation characteristics](grafiks/Fig_TS_Kilis_EN.png)
+![Kilis precipitation characteristics](Fig_TS_Kilis_EN.png)
 
 Kilis has a high mean annual precipitation total and the highest observed RX1day value in the study area.
 
 ### Figure 35. Mardin
 
-![Mardin precipitation characteristics](grafiks/Fig_TS_Mardin_EN.png)
+![Mardin precipitation characteristics](Fig_TS_Mardin_EN.png)
 
 Mardin exhibits comparatively long dry spells and a relatively low annual precipitation total.
 
 ### Figure 36. Şanlıurfa
 
-![Şanlıurfa precipitation characteristics](grafiks/Fig_TS_Sanliurfa_EN.png)
+![Şanlıurfa precipitation characteristics](Fig_TS_Sanliurfa_EN.png)
 
 Şanlıurfa exhibits the lowest mean annual precipitation total, the highest mean CDD, and a concentration of statistically significant trends and change points.
 
 ### Figure 37. Siirt
 
-![Siirt precipitation characteristics](grafiks/Fig_TS_Siirt_EN.png)
+![Siirt precipitation characteristics](Fig_TS_Siirt_EN.png)
 
 Siirt demonstrates the strongest significant positive PRCPTOT Sen's slope estimate and several significant changes in precipitation frequency and intensity.
 
 ### Figure 38. Şırnak
 
-![Şırnak precipitation characteristics](grafiks/Fig_TS_Sirnak_EN.png)
+![Şırnak precipitation characteristics](Fig_TS_Sirnak_EN.png)
 
 Şırnak exhibits significant increases in annual precipitation and wet-day frequency. The modified Mann–Kendall procedure identifies additional significant trends in precipitation extremes.
 
@@ -707,49 +707,49 @@ Siirt demonstrates the strongest significant positive PRCPTOT Sen's slope estima
 
 ### Figure 39. Seasonal PRCPTOT
 
-![Seasonal PRCPTOT](grafiks/Seas_TS_PRCPTOT_EN.png)
+![Seasonal PRCPTOT](Seas_TS_PRCPTOT_EN.png)
 
 The figure illustrates the temporal variability of seasonal precipitation totals.
 
 ### Figure 40. Seasonal R1mm
 
-![Seasonal R1mm](grafiks/Seas_TS_R1mm_EN.png)
+![Seasonal R1mm](Seas_TS_R1mm_EN.png)
 
 The figure compares seasonal wet-day frequency across the study area.
 
 ### Figure 41. Seasonal R10mm
 
-![Seasonal R10mm](grafiks/Seas_TS_R10mm_EN.png)
+![Seasonal R10mm](Seas_TS_R10mm_EN.png)
 
 The figure illustrates seasonal variations in heavy precipitation frequency.
 
 ### Figure 42. Seasonal R20mm
 
-![Seasonal R20mm](grafiks/Seas_TS_R20mm_EN.png)
+![Seasonal R20mm](Seas_TS_R20mm_EN.png)
 
 The figure evaluates the seasonal distribution of very heavy precipitation days.
 
 ### Figure 43. Seasonal SDII
 
-![Seasonal SDII](grafiks/Seas_TS_SDII_EN.png)
+![Seasonal SDII](Seas_TS_SDII_EN.png)
 
 The figure illustrates the seasonal variability of mean precipitation intensity.
 
 ### Figure 44. Seasonal RX1day
 
-![Seasonal RX1day](grafiks/Seas_TS_RX1day_EN.png)
+![Seasonal RX1day](Seas_TS_RX1day_EN.png)
 
 The figure compares seasonal maximum one-day precipitation characteristics.
 
 ### Figure 45. Seasonal CDD
 
-![Seasonal CDD](grafiks/Seas_TS_CDD_EN.png)
+![Seasonal CDD](Seas_TS_CDD_EN.png)
 
 The figure demonstrates the seasonal distribution of consecutive dry-day duration.
 
 ### Figure 46. Seasonal CWD
 
-![Seasonal CWD](grafiks/Seas_TS_CWD_EN.png)
+![Seasonal CWD](Seas_TS_CWD_EN.png)
 
 The figure illustrates seasonal changes in consecutive wet-day duration.
 
