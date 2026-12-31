@@ -1,0 +1,19 @@
+province,province_en,index,n_valid,mk_S,mk_Z,mk_tau,mk_p,trend_dir_tr,trend_dir_en,sig_flag,sig_label_en,lag1_acf,acf_crit_95,autocorr_sig,mmk_Z_HR,mmk_p_HR,mmk_sig_HR,recommended_test
+Adıyaman,Adiyaman,R10mm,45,241,2.3674,0.2555,0.01791,Artan,Increasing,TRUE,Sig. Increasing,0.3161,0.2922,TRUE,2.3674,0.01791,TRUE,Modified MK (Hamed-Rao)
+Adıyaman,Adiyaman,R20mm,45,340,3.3933,0.3764,6.9e-4,Artan,Increasing,TRUE,Sig. Increasing,0.3746,0.2922,TRUE,3.3933,6.9e-4,TRUE,Modified MK (Hamed-Rao)
+Adıyaman,Adiyaman,SDII,45,302,2.9445,0.3051,0.00323,Artan,Increasing,TRUE,Sig. Increasing,0.3618,0.2922,TRUE,2.9445,0.00323,TRUE,Modified MK (Hamed-Rao)
+Adıyaman,Adiyaman,RX5day,45,318,3.101,0.3212,0.00193,Artan,Increasing,TRUE,Sig. Increasing,0.0627,0.2922,FALSE,3.101,0.00193,TRUE,Classic MK
+Diyarbakır,Diyarbakir,CWD,45,264,2.6228,0.2892,0.00872,Artan,Increasing,TRUE,Sig. Increasing,0.2746,0.2922,FALSE,3.5814,3.4e-4,TRUE,Classic MK
+ᗪnlıurfa,Sanliurfa,PRCPTOT,45,212,2.0641,0.2141,0.03901,Artan,Increasing,TRUE,Sig. Increasing,0.3438,0.2922,TRUE,2.0641,0.03901,TRUE,Modified MK (Hamed-Rao)
+ᗪnlıurfa,Sanliurfa,R10mm,45,359,3.5241,0.3772,4.2e-4,Artan,Increasing,TRUE,Sig. Increasing,0.3618,0.2922,TRUE,3.5241,4.2e-4,TRUE,Modified MK (Hamed-Rao)
+ᗪnlıurfa,Sanliurfa,R20mm,45,351,3.5111,0.3908,4.5e-4,Artan,Increasing,TRUE,Sig. Increasing,0.5151,0.2922,TRUE,3.0738,0.00211,TRUE,Modified MK (Hamed-Rao)
+ᗪnlıurfa,Sanliurfa,SDII,45,426,4.1575,0.4303,3e-5,Artan,Increasing,TRUE,Sig. Increasing,0.4818,0.2922,TRUE,4.9849,0,TRUE,Modified MK (Hamed-Rao)
+ᗪnlıurfa,Sanliurfa,RX5day,45,280,2.7293,0.2828,0.00635,Artan,Increasing,TRUE,Sig. Increasing,0.231,0.2922,FALSE,2.7293,0.00635,TRUE,Classic MK
+ᗪnlıurfa,Sanliurfa,CDD,45,-202,-1.9673,-0.2051,0.04915,Azalan,Decreasing,TRUE,Sig. Decreasing,-0.0131,0.2922,FALSE,-2.4268,0.01523,TRUE,Classic MK
+Siirt,Siirt,PRCPTOT,45,234,2.2793,0.2364,0.02265,Artan,Increasing,TRUE,Sig. Increasing,0.349,0.2922,TRUE,2.6665,0.00766,TRUE,Modified MK (Hamed-Rao)
+Siirt,Siirt,R10mm,45,253,2.4713,0.2607,0.01346,Artan,Increasing,TRUE,Sig. Increasing,0.4029,0.2922,TRUE,2.7631,0.00573,TRUE,Modified MK (Hamed-Rao)
+Siirt,Siirt,R20mm,45,283,2.8103,0.3101,0.00495,Artan,Increasing,TRUE,Sig. Increasing,-0.0233,0.2922,FALSE,2.8103,0.00495,TRUE,Classic MK
+Siirt,Siirt,SDII,45,338,3.2966,0.3414,9.8e-4,Artan,Increasing,TRUE,Sig. Increasing,0.3942,0.2922,TRUE,2.6322,0.00848,TRUE,Modified MK (Hamed-Rao)
+Siirt,Siirt,RX5day,45,256,2.4945,0.2586,0.01261,Artan,Increasing,TRUE,Sig. Increasing,-0.2022,0.2922,FALSE,3.9253,9e-5,TRUE,Classic MK
+Şırnak,Sirnak,PRCPTOT,45,284,2.7684,0.2869,0.00563,Artan,Increasing,TRUE,Sig. Increasing,0.2822,0.2922,FALSE,2.9349,0.00334,TRUE,Classic MK
+Şırnak,Sirnak,R1mm,45,308,3.0078,0.3153,0.00263,Artan,Increasing,TRUE,Sig. Increasing,0.3776,0.2922,TRUE,3.0078,0.00263,TRUE,Modified MK (Hamed-Rao)

@@ -1,0 +1,10 @@
+index,unit_en,mean_slope,median_slope,min_slope,min_province,max_slope,max_province,n_sig_pos,n_sig_neg
+PRCPTOT,mm/year,1.4389,1.4983,-0.1663,Gaziantep,3.3205,Siirt,3,0
+R1mm,days/year,0.0651,0,-0.1053,Gaziantep,0.4,Sirnak,1,0
+R10mm,days/year,0.0613,0.0556,0,Diyarbakir,0.1736,Siirt,3,0
+R20mm,days/year,0.0207,0,0,Batman,0.0714,Adiyaman,3,0
+SDII,mm/day/year,0.0154,0.0094,-0.0118,Diyarbakir,0.0425,Sanliurfa,3,0
+RX1day,mm/year,0.0809,0.0915,-0.1319,Diyarbakir,0.2085,Siirt,0,0
+RX5day,mm/year,0.2832,0.2696,-0.0725,Kilis,0.5416,Siirt,3,0
+CDD,days/year,-0.181,-0.1719,-0.8516,Sanliurfa,0.3515,Siirt,0,1
+CWD,days/year,0.0077,0,-0.0241,Gaziantep,0.0556,Diyarbakir,1,0

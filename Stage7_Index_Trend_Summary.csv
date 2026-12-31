@@ -1,0 +1,10 @@
+index,total_provinces,sig_increasing,sig_decreasing,non_sig,autocorr_flagged
+PRCPTOT,9,3,0,6,2
+R1mm,9,1,0,8,2
+R10mm,9,3,0,6,3
+R20mm,9,3,0,6,3
+SDII,9,3,0,6,3
+RX1day,9,0,0,9,1
+RX5day,9,3,0,6,1
+CDD,9,0,1,8,0
+CWD,9,1,0,8,0
